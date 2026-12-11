@@ -1,16 +1,17 @@
-## Hi there 👋
+# Renato Balduino
 
-<!--
-**orenatobalduino/orenatobalduino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Arquiteto de Sistemas de Marca, em Palmas-TO.
 
-Here are some ideas to get you started:
+Eu transformo marcas em sistemas: percepção, posicionamento e conversão trabalhando juntos, com apps, automações e conteúdo que sustenta a operação no dia a dia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**O que eu construo**
+- Apps e painéis para operação de empresas locais
+- Automações de atendimento, CRM e follow-up de leads
+- Sites e sistemas de conteúdo ligados a Instagram, Maps e WhatsApp
+
+**Ferramentas do dia a dia**
+Google AI Studio, Antigravity, Canva Pro, Google Pro e Hostinger
+
+**Clareza gera escala.**
+
+Site: orenatobalduino.site · Instagram, YouTube e TikTok: @orenatobalduino
